@@ -1,0 +1,142 @@
+.planner-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.planner-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.planner-header h1 {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.btn-ai {
+  background: rgba(168, 85, 247, 0.2); /* purple 500 */
+  color: #c084fc;
+  border: 1px solid rgba(168, 85, 247, 0.4);
+  padding: 12px 24px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.btn-ai:hover {
+  background: rgba(168, 85, 247, 0.3);
+  transform: translateY(-2px);
+}
+
+.planner-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+}
+
+.day-column {
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.day-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+
+.day-name {
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.day-date {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.slots-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.meal-slot {
+  padding: 12px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.slot-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.slot-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.planned-meal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+}
+
+.kcal {
+  font-size: 0.75rem;
+  color: var(--primary);
+}
+
+.slot-content .empty {
+  height: 60px;
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.slot-content.empty:hover {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.day-footer {
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+@media (max-width: 1000px) {
+  .planner-grid {
+    grid-template-columns: repeat(7, 200px);
+  }
+}

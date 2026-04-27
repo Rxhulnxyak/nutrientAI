@@ -1,0 +1,189 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.dashboard-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.dashboard-header p span {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.stat-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stat-main {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin: 8px 0;
+}
+
+.stat-unit {
+  color: var(--text-muted);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  border-radius: 3px;
+  transition: width 1s ease-out;
+}
+
+.dashboard-row {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 20px;
+}
+
+.main-ring-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring-container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin-top: 20px;
+}
+
+.calorie-ring {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.ring-bg {
+  fill: none;
+  stroke: rgba(0, 0, 0, 0.05);
+  stroke-width: 8;
+}
+
+.ring-progress {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-dasharray: 283;
+  /* stroke-dashoffset handled in inline motion */
+}
+
+.ring-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ring-kcal {
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+.ring-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.ai-insight-card {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  border-left: 4px solid var(--primary) !important;
+}
+
+.ai-icon {
+  font-size: 2rem;
+}
+
+.ai-content h4 {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.ai-content p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.water-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.water-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.water-stats {
+  font-weight: 700;
+  color: #60a5fa;
+}
+
+.water-visual {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: rgba(96, 165, 250, 0.05);
+  border-radius: 12px;
+}
+
+.water-drop {
+  font-size: 1.5rem;
+  opacity: 0.2;
+  filter: grayscale(1);
+  transition: var(--transition);
+}
+
+.water-drop.active {
+  opacity: 1;
+  filter: grayscale(0);
+  transform: scale(1.1);
+}
+
+@media (max-width: 900px) {
+  .dashboard-row {
+    grid-template-columns: 1fr;
+  }
+}
